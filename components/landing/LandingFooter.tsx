@@ -62,7 +62,7 @@ export default function LandingFooter() {
             </div>
           </Link>
           <p style={{ fontSize: "0.84rem", color: "#64748B", lineHeight: 1.7, maxWidth: "260px", margin: "0 0 1.5rem" }}>
-            Reverse-auction marketplace สำหรับช่างยานยนต์ไทย — ใครราคาต่ำสุด ได้รับงาน
+            แพลตฟอร์มเชื่อมต่ออู่กับช่างยานยนต์ไทย — โพสต์งาน รับ bids เลือกช่างที่ใช่
           </p>
           {/* Trust badges */}
           <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>

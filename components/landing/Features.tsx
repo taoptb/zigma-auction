@@ -6,38 +6,38 @@ const FEATURES = [
   {
     icon: TrendingDown,
     color: "#1D4ED8",
-    title: "Reverse Auction",
-    desc: "ช่างแข่งเสนอราคาลง ไม่ใช่อู่ต่อราคาขึ้น — ระบบเดียวในตลาดไทย",
+    title: "Smart Bidding",
+    desc: "ช่างส่ง bid มาแข่งกันเอง — คุณเปรียบเทียบราคาและเลือก bid ที่ตรงใจ ไม่ต้องต่อรองเอง",
   },
   {
     icon: Zap,
     color: "#10B981",
     title: "Real-time Bids",
-    desc: "ดู bids อัพเดทแบบ live ผ่าน Supabase Realtime — ไม่ต้อง refresh",
+    desc: "ดู bids อัพเดทแบบ live ผ่าน Supabase Realtime — เห็นทันทีไม่ต้อง refresh",
   },
   {
     icon: MapPin,
     color: "#3B82F6",
-    title: "PostGIS Location",
-    desc: "คำนวณระยะทางจาก GPS จริง ช่างที่อยู่ใกล้ที่สุดได้รับ priority",
+    title: "ช่างใกล้คุณก่อน",
+    desc: "คำนวณระยะทางจาก GPS จริง ช่างในพื้นที่ของคุณเห็นงานและ bid มาให้ก่อน",
   },
   {
     icon: Bell,
     color: "#8B5CF6",
-    title: "Push Notification",
-    desc: "แจ้งเตือนทันทีเมื่อ bid เข้า, ถูก outbid, หรืออู่ accept งาน",
+    title: "แจ้งเตือนทันที",
+    desc: "รับแจ้งเตือนเมื่อมี bid ใหม่เข้า หรือเมื่ออู่ตอบรับงานของคุณ — ไม่พลาดทุกความเคลื่อนไหว",
   },
   {
     icon: Shield,
     color: "#F43F5E",
     title: "ปลอดภัย 100%",
-    desc: "Supabase Auth + RLS Policy ทุก query ปลอดภัยระดับ row-level",
+    desc: "ข้อมูลทุก transaction ปลอดภัยด้วย Supabase Auth และ RLS Policy ระดับ row-level",
   },
   {
     icon: Clock,
     color: "#1D4ED8",
-    title: "Auto-close Bids",
-    desc: "ระบบปิด bid อัตโนมัติตาม deadline ผ่าน Vercel Cron ทุก 5 นาที",
+    title: "ระบบอัตโนมัติ",
+    desc: "เปิด-ปิด bid ตาม deadline อัตโนมัติ ไม่ต้องคอยดูแล ระบบจัดการให้ทุก 5 นาที",
   },
 ]
 
@@ -89,8 +89,8 @@ export default function Features() {
           >
             ทำไมต้อง Zigma Auction
           </h2>
-          <p style={{ color: "#64748B", fontSize: "0.95rem", maxWidth: "420px", margin: "0 auto", lineHeight: 1.7 }}>
-            เทคโนโลยีทันสมัย สำหรับตลาดช่างยานยนต์ไทย
+          <p style={{ color: "#64748B", fontSize: "0.95rem", maxWidth: "480px", margin: "0 auto", lineHeight: 1.7 }}>
+            เชื่อมต่ออู่กับช่างยานยนต์ไทยได้ง่ายขึ้น ด้วยเทคโนโลยีที่ออกแบบมาสำหรับตลาดไทยโดยเฉพาะ
           </p>
         </div>
 
