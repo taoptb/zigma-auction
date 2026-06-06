@@ -6,8 +6,8 @@ import { MapPin, Shield, Zap } from "lucide-react"
 function ZigmaLogoMark({ size = 22 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M16 2L30 16L16 30L2 16L16 2Z" fill="rgba(232,182,19,0.1)" stroke="#E8B613" strokeWidth="1.5" />
-      <path d="M10.5 11H21.5L10.5 21H21.5" stroke="#E8B613" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M16 2L30 16L16 30L2 16L16 2Z" fill="rgba(29,78,216,0.08)" stroke="#1D4ED8" strokeWidth="1.5" />
+      <path d="M10.5 11H21.5L10.5 21H21.5" stroke="#1D4ED8" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }
@@ -29,9 +29,8 @@ export default function LandingFooter() {
   return (
     <footer
       style={{
-        borderTop: "1px solid rgba(255,255,255,0.06)",
-        background: "rgba(6,8,16,0.85)",
-        backdropFilter: "blur(8px)",
+        borderTop: "1px solid #E2E8F0",
+        background: "#F8FAFC",
       }}
     >
       {/* Main footer content */}
@@ -54,21 +53,21 @@ export default function LandingFooter() {
           >
             <ZigmaLogoMark size={22} />
             <div style={{ display: "flex", alignItems: "baseline", gap: "3px" }}>
-              <span className="font-display" style={{ fontSize: "1.2rem", fontWeight: 800, color: "#EDF2FF", letterSpacing: "0.04em" }}>
+              <span className="font-display" style={{ fontSize: "1.2rem", fontWeight: 800, color: "#0F172A", letterSpacing: "0.04em" }}>
                 ZIGMA
               </span>
-              <span className="font-display" style={{ fontSize: "1.2rem", fontWeight: 800, color: "#E8B613", letterSpacing: "0.04em" }}>
+              <span className="font-display" style={{ fontSize: "1.2rem", fontWeight: 800, color: "#1D4ED8", letterSpacing: "0.04em" }}>
                 AUCTION
               </span>
             </div>
           </Link>
-          <p style={{ fontSize: "0.84rem", color: "#6B7A99", lineHeight: 1.7, maxWidth: "260px", margin: "0 0 1.5rem" }}>
+          <p style={{ fontSize: "0.84rem", color: "#64748B", lineHeight: 1.7, maxWidth: "260px", margin: "0 0 1.5rem" }}>
             Reverse-auction marketplace สำหรับช่างยานยนต์ไทย — ใครราคาต่ำสุด ได้รับงาน
           </p>
           {/* Trust badges */}
-          <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
             {[
-              { icon: <Zap size={12} color="#E8B613" />, text: "Real-time bids" },
+              { icon: <Zap size={12} color="#1D4ED8" />, text: "Real-time bids" },
               { icon: <MapPin size={12} color="#10B981" />, text: "PostGIS location" },
               { icon: <Shield size={12} color="#3B82F6" />, text: "Supabase Auth" },
             ].map((badge) => (
@@ -79,9 +78,9 @@ export default function LandingFooter() {
                   alignItems: "center",
                   gap: "5px",
                   fontSize: "0.68rem",
-                  color: "#3D4F6B",
-                  background: "rgba(255,255,255,0.04)",
-                  border: "1px solid rgba(255,255,255,0.07)",
+                  color: "#64748B",
+                  background: "#FFFFFF",
+                  border: "1px solid #E2E8F0",
                   padding: "3px 8px",
                   borderRadius: "4px",
                   letterSpacing: "0.03em",
@@ -96,7 +95,7 @@ export default function LandingFooter() {
 
         {/* Platform links */}
         <div>
-          <p style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.14em", color: "#3D4F6B", textTransform: "uppercase", margin: "0 0 1rem" }}>
+          <p style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.14em", color: "#94A3B8", textTransform: "uppercase", margin: "0 0 1rem" }}>
             แพลตฟอร์ม
           </p>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
@@ -105,13 +104,13 @@ export default function LandingFooter() {
                 key={item.href}
                 href={item.href}
                 style={{
-                  color: "#6B7A99",
+                  color: "#64748B",
                   textDecoration: "none",
                   fontSize: "0.875rem",
                   transition: "color 0.15s",
                 }}
-                onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#EDF2FF")}
-                onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#6B7A99")}
+                onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#0F172A")}
+                onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#64748B")}
               >
                 {item.label}
               </Link>
@@ -121,7 +120,7 @@ export default function LandingFooter() {
 
         {/* Account links */}
         <div>
-          <p style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.14em", color: "#3D4F6B", textTransform: "uppercase", margin: "0 0 1rem" }}>
+          <p style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.14em", color: "#94A3B8", textTransform: "uppercase", margin: "0 0 1rem" }}>
             บัญชี
           </p>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
@@ -130,13 +129,13 @@ export default function LandingFooter() {
                 key={item.href}
                 href={item.href}
                 style={{
-                  color: "#6B7A99",
+                  color: "#64748B",
                   textDecoration: "none",
                   fontSize: "0.875rem",
                   transition: "color 0.15s",
                 }}
-                onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#EDF2FF")}
-                onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#6B7A99")}
+                onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#0F172A")}
+                onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#64748B")}
               >
                 {item.label}
               </Link>
@@ -148,7 +147,7 @@ export default function LandingFooter() {
       {/* Bottom bar */}
       <div
         style={{
-          borderTop: "1px solid rgba(255,255,255,0.05)",
+          borderTop: "1px solid #E2E8F0",
           padding: "1rem 1.5rem",
           maxWidth: "1200px",
           margin: "0 auto",
@@ -159,11 +158,11 @@ export default function LandingFooter() {
           gap: "0.75rem",
         }}
       >
-        <p style={{ color: "#3D4F6B", fontSize: "0.75rem", margin: 0 }}>
+        <p style={{ color: "#94A3B8", fontSize: "0.75rem", margin: 0 }}>
           © 2026 Zigma Auction · Powered by{" "}
-          <span style={{ color: "#E8B613" }}>Zigma Auto Glass</span>
+          <span style={{ color: "#1D4ED8" }}>Zigma Auto Glass</span>
         </p>
-        <p style={{ color: "#3D4F6B", fontSize: "0.72rem", margin: 0, letterSpacing: "0.04em" }}>
+        <p style={{ color: "#CBD5E1", fontSize: "0.72rem", margin: 0, letterSpacing: "0.04em" }}>
           Next.js · Supabase · Mapbox · Vercel
         </p>
       </div>

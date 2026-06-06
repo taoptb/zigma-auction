@@ -5,7 +5,7 @@ import { Zap, MapPin, Shield, TrendingDown, Bell, Clock } from "lucide-react"
 const FEATURES = [
   {
     icon: TrendingDown,
-    color: "#E8B613",
+    color: "#1D4ED8",
     title: "Reverse Auction",
     desc: "ช่างแข่งเสนอราคาลง ไม่ใช่อู่ต่อราคาขึ้น — ระบบเดียวในตลาดไทย",
   },
@@ -35,7 +35,7 @@ const FEATURES = [
   },
   {
     icon: Clock,
-    color: "#E8B613",
+    color: "#1D4ED8",
     title: "Auto-close Bids",
     desc: "ระบบปิด bid อัตโนมัติตาม deadline ผ่าน Vercel Cron ทุก 5 นาที",
   },
@@ -47,12 +47,13 @@ export default function Features() {
       id="features"
       style={{
         padding: "7rem 1.5rem",
-        borderTop: "1px solid rgba(255,255,255,0.05)",
+        borderTop: "1px solid #E2E8F0",
+        background: "#F8FAFC",
         position: "relative",
         overflow: "hidden",
       }}
     >
-      {/* Subtle glow */}
+      {/* Subtle blue glow */}
       <div
         style={{
           position: "absolute",
@@ -60,7 +61,7 @@ export default function Features() {
           left: "20%",
           width: "500px",
           height: "400px",
-          background: "radial-gradient(circle, rgba(59,130,246,0.04) 0%, transparent 70%)",
+          background: "radial-gradient(circle, rgba(29,78,216,0.04) 0%, transparent 70%)",
           pointerEvents: "none",
         }}
       />
@@ -69,18 +70,18 @@ export default function Features() {
         {/* Header */}
         <div style={{ textAlign: "center", marginBottom: "4rem" }}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "10px", marginBottom: "1rem" }}>
-            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
-            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#E8B613", textTransform: "uppercase" }}>
+            <div style={{ width: "24px", height: "1.5px", background: "#1D4ED8", borderRadius: "1px" }} />
+            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#1D4ED8", textTransform: "uppercase" }}>
               PLATFORM FEATURES
             </span>
-            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
+            <div style={{ width: "24px", height: "1.5px", background: "#1D4ED8", borderRadius: "1px" }} />
           </div>
           <h2
             className="font-display"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
               fontWeight: 800,
-              color: "#EDF2FF",
+              color: "#0F172A",
               textTransform: "uppercase",
               margin: "0 0 0.625rem",
               letterSpacing: "-0.01em",
@@ -88,7 +89,7 @@ export default function Features() {
           >
             ทำไมต้อง Zigma Auction
           </h2>
-          <p style={{ color: "#6B7A99", fontSize: "0.95rem", maxWidth: "420px", margin: "0 auto", lineHeight: 1.7 }}>
+          <p style={{ color: "#64748B", fontSize: "0.95rem", maxWidth: "420px", margin: "0 auto", lineHeight: 1.7 }}>
             เทคโนโลยีทันสมัย สำหรับตลาดช่างยานยนต์ไทย
           </p>
         </div>
@@ -99,10 +100,11 @@ export default function Features() {
             display: "grid",
             gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))",
             gap: "1px",
-            background: "rgba(255,255,255,0.05)",
+            background: "#E2E8F0",
             borderRadius: "16px",
             overflow: "hidden",
-            border: "1px solid rgba(255,255,255,0.07)",
+            border: "1px solid #E2E8F0",
+            boxShadow: "0 1px 4px rgba(0,0,0,0.04)",
           }}
         >
           {FEATURES.map((feat) => {
@@ -112,14 +114,14 @@ export default function Features() {
                 key={feat.title}
                 style={{
                   padding: "2rem",
-                  background: "#060C1A",
+                  background: "#FFFFFF",
                   transition: "background 0.2s",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "rgba(13,22,38,0.9)"
+                  (e.currentTarget as HTMLElement).style.background = "#F8FAFC"
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "#060C1A"
+                  (e.currentTarget as HTMLElement).style.background = "#FFFFFF"
                 }}
               >
                 {/* Icon */}
@@ -128,8 +130,8 @@ export default function Features() {
                     width: "40px",
                     height: "40px",
                     borderRadius: "10px",
-                    background: `${feat.color}12`,
-                    border: `1px solid ${feat.color}22`,
+                    background: `${feat.color}0F`,
+                    border: `1px solid ${feat.color}20`,
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -139,10 +141,10 @@ export default function Features() {
                   <IconComp size={18} color={feat.color} strokeWidth={1.75} />
                 </div>
 
-                <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#EDF2FF", margin: "0 0 0.5rem", lineHeight: 1.4 }}>
+                <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#0F172A", margin: "0 0 0.5rem", lineHeight: 1.4 }}>
                   {feat.title}
                 </h3>
-                <p style={{ fontSize: "0.84rem", color: "#6B7A99", margin: 0, lineHeight: 1.7 }}>
+                <p style={{ fontSize: "0.84rem", color: "#64748B", margin: 0, lineHeight: 1.7 }}>
                   {feat.desc}
                 </p>
               </div>

@@ -9,19 +9,19 @@ const TABS = [
     icon: <Store size={16} />,
     label: "อู่ / ร้าน",
     sublabel: "ผู้โพสต์งาน",
-    color: "#E8B613",
+    color: "#1D4ED8",
     steps: [
       {
         number: "01",
         icon: FileText,
-        iconColor: "#E8B613",
+        iconColor: "#1D4ED8",
         title: "โพสต์งานที่ต้องการ",
         desc: "ระบุประเภทงาน รายละเอียดรถ งบประมาณสูงสุด และสถานที่ — ใช้เวลาไม่ถึง 5 นาที",
       },
       {
         number: "02",
         icon: Zap,
-        iconColor: "#E8B613",
+        iconColor: "#1D4ED8",
         title: "รับ Bids แบบ Real-time",
         desc: "ช่าง freelance ในรัศมีใกล้เคียงจะแข่งกัน bid ราคา คุณเห็น bids เรียงจากต่ำสุดแบบ live",
       },
@@ -75,9 +75,9 @@ export default function HowItWorks() {
       id="how-it-works"
       style={{
         padding: "7rem 1.5rem",
-        background: "rgba(13,22,38,0.45)",
-        borderTop: "1px solid rgba(255,255,255,0.05)",
-        borderBottom: "1px solid rgba(255,255,255,0.05)",
+        background: "#F1F5F9",
+        borderTop: "1px solid #E2E8F0",
+        borderBottom: "1px solid #E2E8F0",
         position: "relative",
         overflow: "hidden",
       }}
@@ -91,7 +91,7 @@ export default function HowItWorks() {
           transform: "translate(-50%,-50%)",
           width: "800px",
           height: "400px",
-          background: `radial-gradient(ellipse, ${active.id === "garage" ? "rgba(232,182,19,0.03)" : "rgba(16,185,129,0.03)"} 0%, transparent 70%)`,
+          background: `radial-gradient(ellipse, ${active.id === "garage" ? "rgba(29,78,216,0.04)" : "rgba(16,185,129,0.04)"} 0%, transparent 70%)`,
           pointerEvents: "none",
           transition: "background 0.5s",
         }}
@@ -101,18 +101,18 @@ export default function HowItWorks() {
         {/* Section header */}
         <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "10px", marginBottom: "1rem" }}>
-            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
-            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#E8B613", textTransform: "uppercase" }}>
+            <div style={{ width: "24px", height: "1.5px", background: "#1D4ED8", borderRadius: "1px" }} />
+            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#1D4ED8", textTransform: "uppercase" }}>
               HOW IT WORKS
             </span>
-            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
+            <div style={{ width: "24px", height: "1.5px", background: "#1D4ED8", borderRadius: "1px" }} />
           </div>
           <h2
             className="font-display"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
               fontWeight: 800,
-              color: "#EDF2FF",
+              color: "#0F172A",
               textTransform: "uppercase",
               margin: "0 0 0.5rem",
               letterSpacing: "-0.01em",
@@ -120,7 +120,7 @@ export default function HowItWorks() {
           >
             วิธีใช้งาน
           </h2>
-          <p style={{ color: "#6B7A99", fontSize: "0.95rem" }}>เริ่มต้นได้ใน 3 ขั้นตอนง่ายๆ</p>
+          <p style={{ color: "#64748B", fontSize: "0.95rem" }}>เริ่มต้นได้ใน 3 ขั้นตอนง่ายๆ</p>
         </div>
 
         {/* Role Tabs */}
@@ -135,14 +135,17 @@ export default function HowItWorks() {
                 gap: "7px",
                 padding: "0.6rem 1.4rem",
                 borderRadius: "8px",
-                border: `1px solid ${activeTab === tab.id ? tab.color : "rgba(255,255,255,0.08)"}`,
-                background: activeTab === tab.id ? `rgba(${tab.id === "garage" ? "232,182,19" : "16,185,129"},0.1)` : "transparent",
-                color: activeTab === tab.id ? tab.color : "#6B7A99",
+                border: `1px solid ${activeTab === tab.id ? tab.color : "#E2E8F0"}`,
+                background: activeTab === tab.id
+                  ? tab.id === "garage" ? "rgba(29,78,216,0.08)" : "rgba(16,185,129,0.08)"
+                  : "#FFFFFF",
+                color: activeTab === tab.id ? tab.color : "#64748B",
                 fontWeight: 600,
                 fontSize: "0.875rem",
                 cursor: "pointer",
                 transition: "all 0.2s",
                 fontFamily: "var(--font-sans)",
+                boxShadow: activeTab === tab.id ? "none" : "0 1px 3px rgba(0,0,0,0.06)",
               }}
             >
               {tab.icon}
@@ -174,32 +177,36 @@ export default function HowItWorks() {
                 style={{
                   position: "relative",
                   padding: "1.75rem",
-                  background: "rgba(13,22,38,0.7)",
-                  border: "1px solid rgba(255,255,255,0.07)",
+                  background: "#FFFFFF",
+                  border: "1px solid #E2E8F0",
                   borderRadius: "14px",
                   overflow: "hidden",
-                  transition: "border-color 0.25s, transform 0.25s",
+                  transition: "border-color 0.25s, transform 0.25s, box-shadow 0.25s",
+                  boxShadow: "0 1px 3px rgba(0,0,0,0.06)",
                 }}
                 onMouseEnter={(e) => {
                   const el = e.currentTarget as HTMLElement
-                  el.style.borderColor = `${active.color}33`
+                  el.style.borderColor = `${active.color}40`
                   el.style.transform = "translateY(-3px)"
+                  el.style.boxShadow = `0 8px 24px rgba(0,0,0,0.08), 0 0 0 1px ${active.color}20`
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget as HTMLElement
-                  el.style.borderColor = "rgba(255,255,255,0.07)"
+                  el.style.borderColor = "#E2E8F0"
                   el.style.transform = "translateY(0)"
+                  el.style.boxShadow = "0 1px 3px rgba(0,0,0,0.06)"
                 }}
               >
-                {/* Subtle top glow */}
+                {/* Subtle top accent line */}
                 <div
                   style={{
                     position: "absolute",
                     top: 0,
                     left: 0,
                     right: 0,
-                    height: "1px",
-                    background: `linear-gradient(90deg, transparent, ${step.iconColor}30, transparent)`,
+                    height: "2px",
+                    background: `linear-gradient(90deg, transparent, ${step.iconColor}40, transparent)`,
+                    borderRadius: "14px 14px 0 0",
                   }}
                 />
 
@@ -209,7 +216,7 @@ export default function HowItWorks() {
                   style={{
                     fontSize: "3.5rem",
                     fontWeight: 800,
-                    color: `${step.iconColor}0D`,
+                    color: `${step.iconColor}0C`,
                     lineHeight: 1,
                     marginBottom: "0.75rem",
                     letterSpacing: "-0.03em",
@@ -227,8 +234,8 @@ export default function HowItWorks() {
                     width: "40px",
                     height: "40px",
                     borderRadius: "10px",
-                    background: `${step.iconColor}12`,
-                    border: `1px solid ${step.iconColor}25`,
+                    background: `${step.iconColor}0F`,
+                    border: `1px solid ${step.iconColor}22`,
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -256,12 +263,12 @@ export default function HowItWorks() {
                 </span>
 
                 {/* Title */}
-                <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#EDF2FF", margin: "0 0 0.625rem", lineHeight: 1.4 }}>
+                <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#0F172A", margin: "0 0 0.625rem", lineHeight: 1.4 }}>
                   {step.title}
                 </h3>
 
                 {/* Desc */}
-                <p style={{ fontSize: "0.84rem", color: "#6B7A99", lineHeight: 1.75, margin: 0 }}>
+                <p style={{ fontSize: "0.84rem", color: "#64748B", lineHeight: 1.75, margin: 0 }}>
                   {step.desc}
                 </p>
 
@@ -274,7 +281,7 @@ export default function HowItWorks() {
                       right: "-14px",
                       transform: "translateY(-50%)",
                       zIndex: 10,
-                      color: `${step.iconColor}50`,
+                      color: `${step.iconColor}40`,
                     }}
                     className="hidden md:block"
                   >

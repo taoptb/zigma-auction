@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="th"
       className={`${barlowCondensed.variable} ${notoSansThai.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col" style={{ background: "#060C1A", color: "#EDF2FF", fontFamily: "var(--font-sans)" }}>
+      <body className="min-h-full flex flex-col" style={{ background: "#FFFFFF", color: "#0F172A", fontFamily: "var(--font-sans)" }}>
         {children}
       </body>
     </html>

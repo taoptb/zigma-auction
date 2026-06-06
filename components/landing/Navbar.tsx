@@ -14,9 +14,9 @@ function ZigmaLogoMark({ size = 28 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       {/* Outer diamond */}
-      <path d="M16 2L30 16L16 30L2 16L16 2Z" fill="rgba(232,182,19,0.12)" stroke="#E8B613" strokeWidth="1.5"/>
+      <path d="M16 2L30 16L16 30L2 16L16 2Z" fill="rgba(29,78,216,0.1)" stroke="#1D4ED8" strokeWidth="1.5"/>
       {/* Z letterform */}
-      <path d="M10.5 11H21.5L10.5 21H21.5" stroke="#E8B613" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
+      <path d="M10.5 11H21.5L10.5 21H21.5" stroke="#1D4ED8" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>
   )
 }
@@ -30,10 +30,11 @@ export default function Navbar() {
         position: "sticky",
         top: 0,
         zIndex: 50,
-        borderBottom: "1px solid rgba(255,255,255,0.06)",
+        borderBottom: "1px solid #E2E8F0",
         backdropFilter: "blur(16px)",
         WebkitBackdropFilter: "blur(16px)",
-        background: "rgba(6,12,26,0.88)",
+        background: "rgba(255,255,255,0.92)",
+        boxShadow: "0 1px 3px rgba(0,0,0,0.06)",
       }}
     >
       <div
@@ -57,13 +58,13 @@ export default function Navbar() {
           <div style={{ display: "flex", alignItems: "baseline", gap: "3px" }}>
             <span
               className="font-display"
-              style={{ fontSize: "1.5rem", fontWeight: 800, color: "#EDF2FF", letterSpacing: "0.04em", lineHeight: 1 }}
+              style={{ fontSize: "1.5rem", fontWeight: 800, color: "#0F172A", letterSpacing: "0.04em", lineHeight: 1 }}
             >
               ZIGMA
             </span>
             <span
               className="font-display"
-              style={{ fontSize: "1.5rem", fontWeight: 800, color: "#E8B613", letterSpacing: "0.04em", lineHeight: 1 }}
+              style={{ fontSize: "1.5rem", fontWeight: 800, color: "#1D4ED8", letterSpacing: "0.04em", lineHeight: 1 }}
             >
               AUCTION
             </span>
@@ -72,10 +73,11 @@ export default function Navbar() {
             style={{
               fontSize: "0.55rem",
               fontWeight: 600,
-              color: "#3D4F6B",
+              color: "#1D4ED8",
               letterSpacing: "0.18em",
               textTransform: "uppercase",
-              border: "1px solid rgba(255,255,255,0.1)",
+              background: "rgba(29,78,216,0.08)",
+              border: "1px solid rgba(29,78,216,0.18)",
               padding: "2px 5px",
               borderRadius: "3px",
               alignSelf: "center",
@@ -96,15 +98,15 @@ export default function Navbar() {
               key={item.href}
               href={item.href}
               style={{
-                color: "#6B7A99",
+                color: "#64748B",
                 textDecoration: "none",
                 fontSize: "0.875rem",
                 fontWeight: 500,
                 transition: "color 0.15s",
                 cursor: "pointer",
               }}
-              onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#EDF2FF")}
-              onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#6B7A99")}
+              onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#0F172A")}
+              onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#64748B")}
             >
               {item.label}
             </Link>
@@ -116,7 +118,7 @@ export default function Navbar() {
           <Link
             href="/login"
             style={{
-              color: "#9AA8C0",
+              color: "#475569",
               textDecoration: "none",
               fontSize: "0.875rem",
               fontWeight: 500,
@@ -127,12 +129,12 @@ export default function Navbar() {
             }}
             onMouseEnter={(e) => {
               const el = e.currentTarget as HTMLElement
-              el.style.color = "#EDF2FF"
-              el.style.background = "rgba(255,255,255,0.05)"
+              el.style.color = "#0F172A"
+              el.style.background = "#F1F5F9"
             }}
             onMouseLeave={(e) => {
               const el = e.currentTarget as HTMLElement
-              el.style.color = "#9AA8C0"
+              el.style.color = "#475569"
               el.style.background = "transparent"
             }}
           >
@@ -141,28 +143,28 @@ export default function Navbar() {
           <Link
             href="/register"
             style={{
-              background: "#E8B613",
-              color: "#0A0F1E",
+              background: "#1D4ED8",
+              color: "#FFFFFF",
               textDecoration: "none",
               fontSize: "0.875rem",
               fontWeight: 700,
               padding: "0.5rem 1.25rem",
               borderRadius: "6px",
               letterSpacing: "0.01em",
-              boxShadow: "0 2px 12px rgba(232,182,19,0.3)",
+              boxShadow: "0 2px 8px rgba(29,78,216,0.25)",
               transition: "background 0.15s, box-shadow 0.15s, transform 0.1s",
               cursor: "pointer",
             }}
             onMouseEnter={(e) => {
               const el = e.currentTarget as HTMLElement
-              el.style.background = "#F0C020"
-              el.style.boxShadow = "0 4px 20px rgba(232,182,19,0.45)"
+              el.style.background = "#1E40AF"
+              el.style.boxShadow = "0 4px 16px rgba(29,78,216,0.35)"
               el.style.transform = "translateY(-1px)"
             }}
             onMouseLeave={(e) => {
               const el = e.currentTarget as HTMLElement
-              el.style.background = "#E8B613"
-              el.style.boxShadow = "0 2px 12px rgba(232,182,19,0.3)"
+              el.style.background = "#1D4ED8"
+              el.style.boxShadow = "0 2px 8px rgba(29,78,216,0.25)"
               el.style.transform = "translateY(0)"
             }}
           >
@@ -177,11 +179,11 @@ export default function Navbar() {
           aria-label={mobileOpen ? "ปิดเมนู" : "เปิดเมนู"}
           style={{
             background: "transparent",
-            border: "1px solid rgba(255,255,255,0.12)",
+            border: "1px solid #E2E8F0",
             borderRadius: "8px",
             padding: "0.5rem",
             cursor: "pointer",
-            color: "#9AA8C0",
+            color: "#475569",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -195,10 +197,10 @@ export default function Navbar() {
       {mobileOpen && (
         <div
           style={{
-            borderTop: "1px solid rgba(255,255,255,0.06)",
-            background: "rgba(6,12,26,0.97)",
+            borderTop: "1px solid #E2E8F0",
+            background: "#FFFFFF",
             padding: "1rem 1.5rem 1.5rem",
-            backdropFilter: "blur(16px)",
+            boxShadow: "0 8px 24px rgba(0,0,0,0.08)",
           }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: "0.25rem", marginBottom: "1.25rem" }}>
@@ -208,7 +210,7 @@ export default function Navbar() {
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
                 style={{
-                  color: "#9AA8C0",
+                  color: "#475569",
                   textDecoration: "none",
                   fontSize: "1rem",
                   fontWeight: 500,
@@ -225,13 +227,13 @@ export default function Navbar() {
             <Link
               href="/login"
               style={{
-                color: "#EDF2FF",
+                color: "#0F172A",
                 textDecoration: "none",
                 fontSize: "0.95rem",
                 fontWeight: 500,
                 padding: "0.75rem 1rem",
                 borderRadius: "8px",
-                border: "1px solid rgba(255,255,255,0.1)",
+                border: "1px solid #E2E8F0",
                 textAlign: "center",
               }}
             >
@@ -240,8 +242,8 @@ export default function Navbar() {
             <Link
               href="/register"
               style={{
-                background: "#E8B613",
-                color: "#0A0F1E",
+                background: "#1D4ED8",
+                color: "#FFFFFF",
                 textDecoration: "none",
                 fontSize: "0.95rem",
                 fontWeight: 700,

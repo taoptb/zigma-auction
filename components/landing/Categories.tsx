@@ -8,10 +8,10 @@ const CATEGORIES = [
     nameTh: "ติดตั้งกระจกรถยนต์",
     nameEn: "Auto Glass Install",
     desc: "เปลี่ยนกระจกหน้า กระจกหลัง กระจกข้าง ทุกรุ่นรถ",
-    color: "#3B82F6",
-    bg: "rgba(59,130,246,0.07)",
-    border: "rgba(59,130,246,0.14)",
-    hoverBorder: "rgba(59,130,246,0.3)",
+    color: "#1D4ED8",
+    bg: "rgba(29,78,216,0.05)",
+    border: "rgba(29,78,216,0.12)",
+    hoverBorder: "rgba(29,78,216,0.28)",
   },
   {
     icon: Wrench,
@@ -19,19 +19,19 @@ const CATEGORIES = [
     nameEn: "Auto Glass Repair",
     desc: "ซ่อมรอยแตก เติมน้ำยา ไม่ต้องเปลี่ยนใหม่",
     color: "#8B5CF6",
-    bg: "rgba(139,92,246,0.07)",
-    border: "rgba(139,92,246,0.14)",
-    hoverBorder: "rgba(139,92,246,0.3)",
+    bg: "rgba(139,92,246,0.05)",
+    border: "rgba(139,92,246,0.12)",
+    hoverBorder: "rgba(139,92,246,0.28)",
   },
   {
     icon: Layers,
     nameTh: "ฟิล์มกระจกรถยนต์",
     nameEn: "Car Window Film",
     desc: "ฟิล์มกรองแสง UV ลดความร้อน ทุกรุ่นรถ",
-    color: "#E8B613",
-    bg: "rgba(232,182,19,0.07)",
-    border: "rgba(232,182,19,0.18)",
-    hoverBorder: "rgba(232,182,19,0.35)",
+    color: "#F59E0B",
+    bg: "rgba(245,158,11,0.05)",
+    border: "rgba(245,158,11,0.15)",
+    hoverBorder: "rgba(245,158,11,0.32)",
   },
   {
     icon: Building2,
@@ -39,9 +39,9 @@ const CATEGORIES = [
     nameEn: "Building Film",
     desc: "ติดฟิล์มกระจกอาคาร บ้าน คอนโด ออฟฟิศ",
     color: "#10B981",
-    bg: "rgba(16,185,129,0.07)",
-    border: "rgba(16,185,129,0.14)",
-    hoverBorder: "rgba(16,185,129,0.3)",
+    bg: "rgba(16,185,129,0.05)",
+    border: "rgba(16,185,129,0.12)",
+    hoverBorder: "rgba(16,185,129,0.28)",
   },
   {
     icon: ShieldCheck,
@@ -49,21 +49,21 @@ const CATEGORIES = [
     nameEn: "Wrap & PPF",
     desc: "PPF, Full Wrap, Partial Wrap ทุกสีและลาย",
     color: "#F43F5E",
-    bg: "rgba(244,63,94,0.07)",
-    border: "rgba(244,63,94,0.14)",
-    hoverBorder: "rgba(244,63,94,0.3)",
+    bg: "rgba(244,63,94,0.05)",
+    border: "rgba(244,63,94,0.12)",
+    hoverBorder: "rgba(244,63,94,0.28)",
   },
 ]
 
 export default function Categories() {
   return (
-    <section id="categories" style={{ padding: "7rem 1.5rem" }}>
+    <section id="categories" style={{ padding: "7rem 1.5rem", background: "#FFFFFF", borderTop: "1px solid #E2E8F0" }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
         {/* Header */}
         <div style={{ marginBottom: "3.5rem" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "1rem" }}>
-            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
-            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#E8B613", textTransform: "uppercase" }}>
+            <div style={{ width: "24px", height: "1.5px", background: "#1D4ED8", borderRadius: "1px" }} />
+            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#1D4ED8", textTransform: "uppercase" }}>
               JOB CATEGORIES
             </span>
           </div>
@@ -73,7 +73,7 @@ export default function Categories() {
               style={{
                 fontSize: "clamp(2rem, 4vw, 3rem)",
                 fontWeight: 800,
-                color: "#EDF2FF",
+                color: "#0F172A",
                 textTransform: "uppercase",
                 margin: 0,
                 letterSpacing: "-0.01em",
@@ -81,7 +81,7 @@ export default function Categories() {
             >
               ประเภทงาน
             </h2>
-            <p style={{ color: "#6B7A99", fontSize: "0.9rem", margin: 0 }}>
+            <p style={{ color: "#64748B", fontSize: "0.9rem", margin: 0 }}>
               {CATEGORIES.length} ประเภท — พร้อมรับ bid ทั้งหมด
             </p>
           </div>
@@ -109,18 +109,19 @@ export default function Categories() {
                   transition: "transform 0.22s cubic-bezier(0.16,1,0.3,1), border-color 0.22s, box-shadow 0.22s",
                   position: "relative",
                   overflow: "hidden",
+                  boxShadow: "0 1px 3px rgba(0,0,0,0.04)",
                 }}
                 onMouseEnter={(e) => {
                   const el = e.currentTarget as HTMLElement
                   el.style.transform = "translateY(-4px)"
                   el.style.borderColor = cat.hoverBorder
-                  el.style.boxShadow = `0 16px 48px ${cat.bg}`
+                  el.style.boxShadow = `0 12px 32px ${cat.bg}, 0 0 0 1px ${cat.hoverBorder}`
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget as HTMLElement
                   el.style.transform = "translateY(0)"
                   el.style.borderColor = cat.border
-                  el.style.boxShadow = "none"
+                  el.style.boxShadow = "0 1px 3px rgba(0,0,0,0.04)"
                 }}
               >
                 {/* Corner glow */}
@@ -131,7 +132,7 @@ export default function Categories() {
                     right: 0,
                     width: "80px",
                     height: "80px",
-                    background: `radial-gradient(circle at top right, ${cat.color}18, transparent 70%)`,
+                    background: `radial-gradient(circle at top right, ${cat.color}14, transparent 70%)`,
                     pointerEvents: "none",
                   }}
                 />
@@ -144,7 +145,7 @@ export default function Categories() {
                     left: 0,
                     right: 0,
                     height: "2px",
-                    background: `linear-gradient(90deg, ${cat.color}60, transparent)`,
+                    background: `linear-gradient(90deg, ${cat.color}50, transparent)`,
                     borderRadius: "14px 14px 0 0",
                   }}
                 />
@@ -155,8 +156,8 @@ export default function Categories() {
                     width: "42px",
                     height: "42px",
                     borderRadius: "10px",
-                    background: `${cat.color}14`,
-                    border: `1px solid ${cat.color}22`,
+                    background: `${cat.color}10`,
+                    border: `1px solid ${cat.color}1E`,
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -166,13 +167,13 @@ export default function Categories() {
                   <IconComp size={20} color={cat.color} strokeWidth={1.75} />
                 </div>
 
-                <h3 style={{ fontSize: "0.95rem", fontWeight: 700, color: "#EDF2FF", margin: "0 0 0.25rem", lineHeight: 1.4 }}>
+                <h3 style={{ fontSize: "0.95rem", fontWeight: 700, color: "#0F172A", margin: "0 0 0.25rem", lineHeight: 1.4 }}>
                   {cat.nameTh}
                 </h3>
                 <p style={{ fontSize: "0.7rem", color: cat.color, fontWeight: 600, margin: "0 0 0.6rem", letterSpacing: "0.04em", textTransform: "uppercase" }}>
                   {cat.nameEn}
                 </p>
-                <p style={{ fontSize: "0.82rem", color: "#6B7A99", margin: 0, lineHeight: 1.65 }}>
+                <p style={{ fontSize: "0.82rem", color: "#64748B", margin: 0, lineHeight: 1.65 }}>
                   {cat.desc}
                 </p>
 
@@ -182,7 +183,7 @@ export default function Categories() {
                     position: "absolute",
                     bottom: "1rem",
                     right: "1rem",
-                    color: `${cat.color}40`,
+                    color: `${cat.color}35`,
                   }}
                 >
                   <ArrowUpRight size={16} />

@@ -52,49 +52,47 @@ function BidTicker() {
   return (
     <div
       style={{
-        background: "rgba(13,22,38,0.92)",
-        border: "1px solid rgba(255,255,255,0.09)",
+        background: "#FFFFFF",
+        border: "1px solid #E2E8F0",
         borderRadius: "16px",
         overflow: "hidden",
-        backdropFilter: "blur(24px)",
-        WebkitBackdropFilter: "blur(24px)",
-        boxShadow: "0 24px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(232,182,19,0.06), inset 0 1px 0 rgba(255,255,255,0.04)",
+        boxShadow: "0 4px 24px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04)",
       }}
     >
       {/* Header */}
       <div style={{
         padding: "1rem 1.25rem",
-        borderBottom: "1px solid rgba(255,255,255,0.06)",
-        background: "rgba(0,0,0,0.2)",
+        borderBottom: "1px solid #F1F5F9",
+        background: "#F8FAFC",
       }}>
         <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "6px" }}>
           <span
             style={{
-              background: "rgba(232,182,19,0.12)",
-              color: "#E8B613",
+              background: "rgba(29,78,216,0.08)",
+              color: "#1D4ED8",
               fontSize: "0.62rem",
               fontWeight: 700,
               letterSpacing: "0.12em",
               padding: "2px 8px",
               borderRadius: "4px",
               textTransform: "uppercase",
-              border: "1px solid rgba(232,182,19,0.22)",
+              border: "1px solid rgba(29,78,216,0.16)",
             }}
           >
             ติดตั้งกระจกรถยนต์
           </span>
           <span style={{ display: "flex", alignItems: "center", gap: "4px", fontSize: "0.68rem", color: "#10B981", fontWeight: 600 }}>
             <span
-              className="animate-pulse-amber"
+              className="animate-pulse-green"
               style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#10B981", display: "inline-block" }}
             />
             LIVE
           </span>
         </div>
-        <p style={{ fontSize: "0.875rem", fontWeight: 600, color: "#EDF2FF", margin: 0, lineHeight: 1.4 }}>
+        <p style={{ fontSize: "0.875rem", fontWeight: 600, color: "#0F172A", margin: 0, lineHeight: 1.4 }}>
           เปลี่ยนกระจกหน้า Toyota Camry 2020
         </p>
-        <p style={{ fontSize: "0.75rem", color: "#6B7A99", margin: "4px 0 0", display: "flex", gap: "12px" }}>
+        <p style={{ fontSize: "0.75rem", color: "#94A3B8", margin: "4px 0 0", display: "flex", gap: "12px" }}>
           <span>งบสูงสุด {THB(12000)}</span>
           <span>·</span>
           <span>บางนา, กรุงเทพฯ</span>
@@ -116,7 +114,7 @@ function BidTicker() {
                 padding: "0.55rem 1.25rem",
                 borderLeft: `3px solid ${isLowest ? "#10B981" : "transparent"}`,
                 background: isFlash
-                  ? "rgba(16,185,129,0.1)"
+                  ? "rgba(16,185,129,0.06)"
                   : isLowest
                   ? "rgba(16,185,129,0.04)"
                   : "transparent",
@@ -127,7 +125,7 @@ function BidTicker() {
                 style={{
                   width: "20px",
                   fontSize: "0.68rem",
-                  color: isLowest ? "#10B981" : "#3D4F6B",
+                  color: isLowest ? "#10B981" : "#CBD5E1",
                   fontWeight: 700,
                   fontFamily: "var(--font-mono)",
                   flexShrink: 0,
@@ -136,10 +134,10 @@ function BidTicker() {
                 {i + 1}
               </span>
               <div style={{ flex: 1, minWidth: 0 }}>
-                <span style={{ fontSize: "0.82rem", color: isLowest ? "#EDF2FF" : "#9AA8C0", fontWeight: isLowest ? 600 : 400 }}>
+                <span style={{ fontSize: "0.82rem", color: isLowest ? "#0F172A" : "#64748B", fontWeight: isLowest ? 600 : 400 }}>
                   {bid.name}
                 </span>
-                <span style={{ fontSize: "0.68rem", color: "#3D4F6B", marginLeft: "8px" }}>
+                <span style={{ fontSize: "0.68rem", color: "#CBD5E1", marginLeft: "8px" }}>
                   {bid.distance} km
                 </span>
               </div>
@@ -148,7 +146,7 @@ function BidTicker() {
                 style={{
                   fontSize: "0.95rem",
                   fontWeight: 700,
-                  color: isLowest ? "#10B981" : "#6B7A99",
+                  color: isLowest ? "#10B981" : "#94A3B8",
                   letterSpacing: "-0.02em",
                 }}
               >
@@ -158,7 +156,7 @@ function BidTicker() {
                 <span
                   style={{
                     marginLeft: "8px",
-                    background: "rgba(16,185,129,0.18)",
+                    background: "rgba(16,185,129,0.12)",
                     color: "#10B981",
                     fontSize: "0.58rem",
                     fontWeight: 700,
@@ -179,8 +177,8 @@ function BidTicker() {
       <div
         style={{
           padding: "0.75rem 1.25rem",
-          borderTop: "1px solid rgba(255,255,255,0.06)",
-          background: "rgba(16,185,129,0.05)",
+          borderTop: "1px solid #F1F5F9",
+          background: "rgba(16,185,129,0.04)",
           display: "flex",
           alignItems: "center",
           justifyContent: "space-between",
@@ -188,7 +186,7 @@ function BidTicker() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
           <TrendingDown size={14} color="#10B981" />
-          <span style={{ fontSize: "0.72rem", color: "#6B7A99", fontWeight: 500 }}>ราคา Bid ต่ำสุดตอนนี้</span>
+          <span style={{ fontSize: "0.72rem", color: "#94A3B8", fontWeight: 500 }}>ราคา Bid ต่ำสุดตอนนี้</span>
         </div>
         <span
           className="font-mono-price animate-number-pop"
@@ -213,23 +211,24 @@ export default function Hero() {
         alignItems: "center",
         overflow: "hidden",
         padding: "5rem 1.5rem 4rem",
+        background: "#FFFFFF",
       }}
     >
-      {/* Grid pattern */}
+      {/* Subtle grid pattern */}
       <div
         style={{
           position: "absolute",
           inset: 0,
           backgroundImage: `
-            linear-gradient(rgba(232,182,19,0.025) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(232,182,19,0.025) 1px, transparent 1px)
+            linear-gradient(rgba(29,78,216,0.025) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(29,78,216,0.025) 1px, transparent 1px)
           `,
           backgroundSize: "56px 56px",
           pointerEvents: "none",
         }}
       />
 
-      {/* Amber glow top-left */}
+      {/* Blue glow top-left */}
       <div
         style={{
           position: "absolute",
@@ -237,7 +236,7 @@ export default function Hero() {
           left: "-8%",
           width: "640px",
           height: "640px",
-          background: "radial-gradient(circle, rgba(232,182,19,0.07) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(29,78,216,0.06) 0%, transparent 65%)",
           pointerEvents: "none",
         }}
       />
@@ -249,7 +248,7 @@ export default function Hero() {
           right: "5%",
           width: "500px",
           height: "500px",
-          background: "radial-gradient(circle, rgba(59,130,246,0.05) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(29,78,216,0.04) 0%, transparent 65%)",
           pointerEvents: "none",
         }}
       />
@@ -268,13 +267,13 @@ export default function Hero() {
           <div>
             {/* Eyebrow */}
             <div className="animate-fade-up" style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "1.5rem" }}>
-              <div style={{ width: "28px", height: "2px", background: "#E8B613", borderRadius: "1px" }} />
+              <div style={{ width: "28px", height: "2px", background: "#1D4ED8", borderRadius: "1px" }} />
               <span
                 style={{
                   fontSize: "0.68rem",
                   fontWeight: 700,
                   letterSpacing: "0.2em",
-                  color: "#E8B613",
+                  color: "#1D4ED8",
                   textTransform: "uppercase",
                 }}
               >
@@ -290,14 +289,14 @@ export default function Hero() {
                 fontWeight: 800,
                 lineHeight: 0.92,
                 letterSpacing: "-0.02em",
-                color: "#EDF2FF",
+                color: "#0F172A",
                 margin: "0 0 0.5rem",
                 textTransform: "uppercase",
               }}
             >
               ใครราคา
               <br />
-              <span style={{ color: "#E8B613" }}>ต่ำสุด</span>
+              <span style={{ color: "#1D4ED8" }}>ต่ำสุด</span>
             </h1>
             <h2
               className="font-display animate-fade-up-delay-1"
@@ -306,7 +305,7 @@ export default function Hero() {
                 fontWeight: 800,
                 lineHeight: 0.92,
                 letterSpacing: "-0.02em",
-                color: "rgba(237,242,255,0.18)",
+                color: "rgba(15,23,42,0.1)",
                 margin: "0 0 2rem",
                 textTransform: "uppercase",
               }}
@@ -320,16 +319,16 @@ export default function Hero() {
               style={{
                 fontSize: "1.05rem",
                 lineHeight: 1.8,
-                color: "#6B7A99",
+                color: "#64748B",
                 maxWidth: "460px",
                 margin: "0 0 2.5rem",
               }}
             >
               อู่โพสต์งาน — ช่าง freelance แข่ง bid ราคา<br />
               ระบบเลือกช่างที่{" "}
-              <span style={{ color: "#EDF2FF", fontWeight: 600 }}>เสนอราคาต่ำสุด</span>{" "}
+              <span style={{ color: "#0F172A", fontWeight: 600 }}>เสนอราคาต่ำสุด</span>{" "}
               และอยู่{" "}
-              <span style={{ color: "#EDF2FF", fontWeight: 600 }}>ใกล้ที่สุด</span>{" "}
+              <span style={{ color: "#0F172A", fontWeight: 600 }}>ใกล้ที่สุด</span>{" "}
               อัตโนมัติ
             </p>
 
@@ -344,29 +343,29 @@ export default function Hero() {
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "8px",
-                  background: "#E8B613",
-                  color: "#0A0F1E",
+                  background: "#1D4ED8",
+                  color: "#FFFFFF",
                   fontWeight: 700,
                   fontSize: "0.95rem",
                   padding: "0.8rem 1.75rem",
                   borderRadius: "8px",
                   textDecoration: "none",
                   letterSpacing: "0.01em",
-                  boxShadow: "0 4px 24px rgba(232,182,19,0.35)",
+                  boxShadow: "0 4px 16px rgba(29,78,216,0.3)",
                   transition: "transform 0.15s, box-shadow 0.15s, background 0.15s",
                   cursor: "pointer",
                 }}
                 onMouseEnter={(e) => {
                   const el = e.currentTarget as HTMLElement
                   el.style.transform = "translateY(-2px)"
-                  el.style.boxShadow = "0 8px 32px rgba(232,182,19,0.48)"
-                  el.style.background = "#F0C020"
+                  el.style.boxShadow = "0 8px 24px rgba(29,78,216,0.4)"
+                  el.style.background = "#1E40AF"
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget as HTMLElement
                   el.style.transform = "translateY(0)"
-                  el.style.boxShadow = "0 4px 24px rgba(232,182,19,0.35)"
-                  el.style.background = "#E8B613"
+                  el.style.boxShadow = "0 4px 16px rgba(29,78,216,0.3)"
+                  el.style.background = "#1D4ED8"
                 }}
               >
                 <Store size={16} />
@@ -379,24 +378,24 @@ export default function Hero() {
                   alignItems: "center",
                   gap: "8px",
                   background: "transparent",
-                  color: "#EDF2FF",
+                  color: "#0F172A",
                   fontWeight: 600,
                   fontSize: "0.95rem",
                   padding: "0.8rem 1.75rem",
                   borderRadius: "8px",
                   textDecoration: "none",
-                  border: "1px solid rgba(255,255,255,0.15)",
+                  border: "1px solid #E2E8F0",
                   transition: "border-color 0.2s, background 0.2s",
                   cursor: "pointer",
                 }}
                 onMouseEnter={(e) => {
                   const el = e.currentTarget as HTMLElement
-                  el.style.borderColor = "rgba(255,255,255,0.3)"
-                  el.style.background = "rgba(255,255,255,0.06)"
+                  el.style.borderColor = "#CBD5E1"
+                  el.style.background = "#F8FAFC"
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget as HTMLElement
-                  el.style.borderColor = "rgba(255,255,255,0.15)"
+                  el.style.borderColor = "#E2E8F0"
                   el.style.background = "transparent"
                 }}
               >
@@ -413,20 +412,20 @@ export default function Hero() {
                 gap: "2rem",
                 marginTop: "2.5rem",
                 paddingTop: "2rem",
-                borderTop: "1px solid rgba(255,255,255,0.07)",
+                borderTop: "1px solid #E2E8F0",
               }}
             >
               {[
-                { icon: <Zap size={14} color="#E8B613" />, value: "Real-time", label: "อัพเดท bids" },
-                { icon: <MapPin size={14} color="#E8B613" />, value: "PostGIS", label: "ระยะทางแม่นยำ" },
-                { icon: <BadgeCheck size={14} color="#E8B613" />, value: "ฟรี", label: "ค่าสมัคร" },
+                { icon: <Zap size={14} color="#1D4ED8" />, value: "Real-time", label: "อัพเดท bids" },
+                { icon: <MapPin size={14} color="#1D4ED8" />, value: "PostGIS", label: "ระยะทางแม่นยำ" },
+                { icon: <BadgeCheck size={14} color="#1D4ED8" />, value: "ฟรี", label: "ค่าสมัคร" },
               ].map((item) => (
                 <div key={item.label} style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "5px" }}>
                     {item.icon}
-                    <span style={{ fontSize: "0.9rem", fontWeight: 700, color: "#EDF2FF" }}>{item.value}</span>
+                    <span style={{ fontSize: "0.9rem", fontWeight: 700, color: "#0F172A" }}>{item.value}</span>
                   </div>
-                  <div style={{ fontSize: "0.72rem", color: "#6B7A99" }}>{item.label}</div>
+                  <div style={{ fontSize: "0.72rem", color: "#94A3B8" }}>{item.label}</div>
                 </div>
               ))}
             </div>
@@ -438,16 +437,16 @@ export default function Hero() {
             style={{ display: "flex", flexDirection: "column", gap: "1rem" }}
           >
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.16em", color: "#3D4F6B", textTransform: "uppercase" }}>
+              <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.16em", color: "#CBD5E1", textTransform: "uppercase" }}>
                 ตัวอย่าง Live Auction
               </span>
-              <span style={{ display: "flex", alignItems: "center", gap: "4px", fontSize: "0.7rem", color: "#3D4F6B" }}>
+              <span style={{ display: "flex", alignItems: "center", gap: "4px", fontSize: "0.7rem", color: "#94A3B8" }}>
                 <TrendingDown size={12} />
                 ราคากำลังลดลง
               </span>
             </div>
             <BidTicker />
-            <p style={{ fontSize: "0.75rem", color: "#3D4F6B", textAlign: "center", lineHeight: 1.7 }}>
+            <p style={{ fontSize: "0.75rem", color: "#94A3B8", textAlign: "center", lineHeight: 1.7 }}>
               ช่างหลายคน bid แข่งกัน — ราคายิ่งลด ยิ่งดีสำหรับอู่<br />
               ช่างที่ bid ต่ำสุด + ใกล้ที่สุด = ได้รับงาน
             </p>

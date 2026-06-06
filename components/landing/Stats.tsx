@@ -18,7 +18,7 @@ const STATS = [
     suffix: "+",
     label: "ช่างในระบบ",
     sublabel: "registered technicians",
-    color: "#E8B613",
+    color: "#1D4ED8",
   },
   {
     icon: MapPin,
@@ -34,7 +34,7 @@ const STATS = [
     suffix: "%",
     label: "ความพึงพอใจ",
     sublabel: "customer satisfaction",
-    color: "#E8B613",
+    color: "#1D4ED8",
   },
 ]
 
@@ -79,7 +79,7 @@ function StatItem({ icon: IconComp, value, suffix, label, sublabel, color }: typ
         padding: "2.5rem 2rem",
         flex: 1,
         position: "relative",
-        borderRight: "1px solid rgba(255,255,255,0.05)",
+        borderRight: "1px solid #E2E8F0",
       }}
     >
       {/* Icon */}
@@ -95,8 +95,8 @@ function StatItem({ icon: IconComp, value, suffix, label, sublabel, color }: typ
             width: "40px",
             height: "40px",
             borderRadius: "10px",
-            background: `${color}12`,
-            border: `1px solid ${color}22`,
+            background: `${color}0F`,
+            border: `1px solid ${color}20`,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -122,10 +122,10 @@ function StatItem({ icon: IconComp, value, suffix, label, sublabel, color }: typ
         <span style={{ fontSize: "0.55em", opacity: 0.7 }}>{suffix}</span>
       </div>
 
-      <div style={{ fontSize: "1rem", fontWeight: 600, color: "#EDF2FF", marginBottom: "4px" }}>
+      <div style={{ fontSize: "1rem", fontWeight: 600, color: "#0F172A", marginBottom: "4px" }}>
         {label}
       </div>
-      <div style={{ fontSize: "0.68rem", color: "#3D4F6B", letterSpacing: "0.08em", textTransform: "uppercase" }}>
+      <div style={{ fontSize: "0.68rem", color: "#94A3B8", letterSpacing: "0.08em", textTransform: "uppercase" }}>
         {sublabel}
       </div>
     </div>
@@ -137,9 +137,9 @@ export default function Stats() {
     <section
       id="stats"
       style={{
-        borderTop: "1px solid rgba(255,255,255,0.05)",
-        borderBottom: "1px solid rgba(255,255,255,0.05)",
-        background: "rgba(13,22,38,0.55)",
+        borderTop: "1px solid #E2E8F0",
+        borderBottom: "1px solid #E2E8F0",
+        background: "#FFFFFF",
         overflow: "hidden",
         position: "relative",
       }}
@@ -148,7 +148,7 @@ export default function Stats() {
       <div
         style={{
           height: "2px",
-          background: "linear-gradient(90deg, transparent 0%, #E8B613 30%, rgba(232,182,19,0.6) 50%, #E8B613 70%, transparent 100%)",
+          background: "linear-gradient(90deg, transparent 0%, #1D4ED8 30%, rgba(29,78,216,0.5) 50%, #1D4ED8 70%, transparent 100%)",
         }}
       />
 
