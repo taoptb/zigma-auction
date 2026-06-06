@@ -1,10 +1,4 @@
 {
   "framework": "nextjs",
-  "regions": ["sin1"],
-  "crons": [
-    {
-      "path": "/api/cron/close-expired-jobs",
-      "schedule": "*/5 * * * *"
-    }
-  ]
+  "regions": ["sin1"]
 }
