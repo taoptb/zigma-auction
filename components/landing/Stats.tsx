@@ -1,12 +1,41 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
+import { CheckCircle, Users, MapPin, Star } from "lucide-react"
 
 const STATS = [
-  { value: 2847,  suffix: "+", label: "งานที่เสร็จแล้ว",  sublabel: "total jobs completed" },
-  { value: 1203,  suffix: "+", label: "ช่างในระบบ",        sublabel: "registered technicians" },
-  { value: 23,    suffix: "",  label: "จังหวัดที่ให้บริการ", sublabel: "provinces covered" },
-  { value: 98,    suffix: "%", label: "ความพึงพอใจ",        sublabel: "customer satisfaction" },
+  {
+    icon: CheckCircle,
+    value: 2847,
+    suffix: "+",
+    label: "งานที่เสร็จแล้ว",
+    sublabel: "total jobs completed",
+    color: "#10B981",
+  },
+  {
+    icon: Users,
+    value: 1203,
+    suffix: "+",
+    label: "ช่างในระบบ",
+    sublabel: "registered technicians",
+    color: "#E8B613",
+  },
+  {
+    icon: MapPin,
+    value: 23,
+    suffix: "",
+    label: "จังหวัดที่ให้บริการ",
+    sublabel: "provinces covered",
+    color: "#3B82F6",
+  },
+  {
+    icon: Star,
+    value: 98,
+    suffix: "%",
+    label: "ความพึงพอใจ",
+    sublabel: "customer satisfaction",
+    color: "#E8B613",
+  },
 ]
 
 function useCountUp(target: number, duration = 1800) {
@@ -39,7 +68,7 @@ function useCountUp(target: number, duration = 1800) {
   return { current, ref }
 }
 
-function StatItem({ value, suffix, label, sublabel }: typeof STATS[0]) {
+function StatItem({ icon: IconComp, value, suffix, label, sublabel, color }: typeof STATS[0]) {
   const { current, ref } = useCountUp(value)
 
   return (
@@ -47,29 +76,56 @@ function StatItem({ value, suffix, label, sublabel }: typeof STATS[0]) {
       ref={ref}
       style={{
         textAlign: "center",
-        padding: "2rem 1.5rem",
-        borderRight: "1px solid rgba(255,255,255,0.06)",
+        padding: "2.5rem 2rem",
         flex: 1,
+        position: "relative",
+        borderRight: "1px solid rgba(255,255,255,0.05)",
       }}
     >
+      {/* Icon */}
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          marginBottom: "1rem",
+        }}
+      >
+        <div
+          style={{
+            width: "40px",
+            height: "40px",
+            borderRadius: "10px",
+            background: `${color}12`,
+            border: `1px solid ${color}22`,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          <IconComp size={18} color={color} strokeWidth={1.75} />
+        </div>
+      </div>
+
+      {/* Number */}
       <div
         className="font-display font-mono-price"
         style={{
           fontSize: "clamp(2.5rem, 5vw, 3.75rem)",
           fontWeight: 800,
-          color: "#F59E0B",
+          color,
           lineHeight: 1,
           letterSpacing: "-0.03em",
           marginBottom: "0.5rem",
         }}
       >
         {current.toLocaleString("th-TH")}
-        <span style={{ fontSize: "0.6em", color: "#FCD34D" }}>{suffix}</span>
+        <span style={{ fontSize: "0.55em", opacity: 0.7 }}>{suffix}</span>
       </div>
+
       <div style={{ fontSize: "1rem", fontWeight: 600, color: "#EDF2FF", marginBottom: "4px" }}>
         {label}
       </div>
-      <div style={{ fontSize: "0.72rem", color: "#3D4F6B", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+      <div style={{ fontSize: "0.68rem", color: "#3D4F6B", letterSpacing: "0.08em", textTransform: "uppercase" }}>
         {sublabel}
       </div>
     </div>
@@ -83,13 +139,18 @@ export default function Stats() {
       style={{
         borderTop: "1px solid rgba(255,255,255,0.05)",
         borderBottom: "1px solid rgba(255,255,255,0.05)",
-        background: "rgba(13,22,38,0.6)",
+        background: "rgba(13,22,38,0.55)",
         overflow: "hidden",
         position: "relative",
       }}
     >
-      {/* Amber accent line */}
-      <div style={{ height: "2px", background: "linear-gradient(90deg, transparent, #F59E0B 30%, #FCD34D 50%, #F59E0B 70%, transparent)", marginBottom: "0" }} />
+      {/* Top accent line */}
+      <div
+        style={{
+          height: "2px",
+          background: "linear-gradient(90deg, transparent 0%, #E8B613 30%, rgba(232,182,19,0.6) 50%, #E8B613 70%, transparent 100%)",
+        }}
+      />
 
       <div
         style={{
@@ -99,7 +160,7 @@ export default function Stats() {
           flexWrap: "wrap",
         }}
       >
-        {STATS.map((s, i) => (
+        {STATS.map((s) => (
           <StatItem key={s.label} {...s} />
         ))}
       </div>

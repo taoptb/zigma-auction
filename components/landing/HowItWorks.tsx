@@ -1,28 +1,34 @@
 "use client"
 
 import { useState } from "react"
+import { Store, Wrench, FileText, Zap, CheckCircle2, MapPin, BadgeDollarSign, Navigation, ArrowRight } from "lucide-react"
 
 const TABS = [
   {
     id: "garage",
-    label: "🏪 อู่ / ร้าน",
+    icon: <Store size={16} />,
+    label: "อู่ / ร้าน",
     sublabel: "ผู้โพสต์งาน",
+    color: "#E8B613",
     steps: [
       {
         number: "01",
-        icon: "📋",
+        icon: FileText,
+        iconColor: "#E8B613",
         title: "โพสต์งานที่ต้องการ",
         desc: "ระบุประเภทงาน รายละเอียดรถ งบประมาณสูงสุด และสถานที่ — ใช้เวลาไม่ถึง 5 นาที",
       },
       {
         number: "02",
-        icon: "⚡",
+        icon: Zap,
+        iconColor: "#E8B613",
         title: "รับ Bids แบบ Real-time",
         desc: "ช่าง freelance ในรัศมีใกล้เคียงจะแข่งกัน bid ราคา คุณเห็น bids เรียงจากต่ำสุดแบบ live",
       },
       {
         number: "03",
-        icon: "✅",
+        icon: CheckCircle2,
+        iconColor: "#10B981",
         title: "เลือก Bid และยืนยัน",
         desc: "กด accept bid ที่ต้องการ ช่างจะได้รับแจ้งทันทีและนำทางมาหาคุณ",
       },
@@ -30,24 +36,29 @@ const TABS = [
   },
   {
     id: "technician",
-    label: "🔧 ช่าง",
+    icon: <Wrench size={16} />,
+    label: "ช่าง",
     sublabel: "ผู้รับงาน",
+    color: "#10B981",
     steps: [
       {
         number: "01",
-        icon: "📍",
+        icon: MapPin,
+        iconColor: "#10B981",
         title: "เปิด GPS และดูงานใกล้เคียง",
         desc: "แผนที่แสดงงานที่อยู่ในรัศมีที่คุณกำหนด — เลือกงานที่เหมาะกับทักษะ",
       },
       {
         number: "02",
-        icon: "💰",
+        icon: BadgeDollarSign,
+        iconColor: "#10B981",
         title: "เสนอราคา (Bid)",
         desc: "Bid ราคาที่คุ้มค่า ระบบจะแจ้งเตือนถ้ามีช่างอื่น bid ต่ำกว่าคุณ",
       },
       {
         number: "03",
-        icon: "🚗",
+        icon: Navigation,
+        iconColor: "#10B981",
         title: "ได้งาน → นำทางทันที",
         desc: "ถ้า bid ของคุณต่ำสุดและอู่ accept — รับงาน navigate ไปหาลูกค้าได้เลย",
       },
@@ -63,31 +74,53 @@ export default function HowItWorks() {
     <section
       id="how-it-works"
       style={{
-        padding: "6rem 1.5rem",
-        background: "rgba(13,22,38,0.5)",
+        padding: "7rem 1.5rem",
+        background: "rgba(13,22,38,0.45)",
         borderTop: "1px solid rgba(255,255,255,0.05)",
         borderBottom: "1px solid rgba(255,255,255,0.05)",
+        position: "relative",
+        overflow: "hidden",
       }}
     >
-      <div style={{ maxWidth: "1000px", margin: "0 auto" }}>
+      {/* Background accent */}
+      <div
+        style={{
+          position: "absolute",
+          top: "50%",
+          left: "50%",
+          transform: "translate(-50%,-50%)",
+          width: "800px",
+          height: "400px",
+          background: `radial-gradient(ellipse, ${active.id === "garage" ? "rgba(232,182,19,0.03)" : "rgba(16,185,129,0.03)"} 0%, transparent 70%)`,
+          pointerEvents: "none",
+          transition: "background 0.5s",
+        }}
+      />
+
+      <div style={{ maxWidth: "1040px", margin: "0 auto", position: "relative" }}>
         {/* Section header */}
-        <div style={{ textAlign: "center", marginBottom: "3rem" }}>
+        <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "10px", marginBottom: "1rem" }}>
-            <div style={{ width: "32px", height: "2px", background: "#F59E0B" }} />
-            <span style={{ fontSize: "0.72rem", fontWeight: 700, letterSpacing: "0.18em", color: "#F59E0B", textTransform: "uppercase" }}>
+            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
+            <span style={{ fontSize: "0.68rem", fontWeight: 700, letterSpacing: "0.2em", color: "#E8B613", textTransform: "uppercase" }}>
               HOW IT WORKS
             </span>
-            <div style={{ width: "32px", height: "2px", background: "#F59E0B" }} />
+            <div style={{ width: "24px", height: "1.5px", background: "#E8B613", borderRadius: "1px" }} />
           </div>
           <h2
             className="font-display"
-            style={{ fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 800, color: "#EDF2FF", textTransform: "uppercase", margin: "0 0 0.5rem" }}
+            style={{
+              fontSize: "clamp(2rem, 4vw, 3rem)",
+              fontWeight: 800,
+              color: "#EDF2FF",
+              textTransform: "uppercase",
+              margin: "0 0 0.5rem",
+              letterSpacing: "-0.01em",
+            }}
           >
             วิธีใช้งาน
           </h2>
-          <p style={{ color: "#6B7A99", fontSize: "1rem" }}>
-            เริ่มต้นได้ใน 3 ขั้นตอน
-          </p>
+          <p style={{ color: "#6B7A99", fontSize: "0.95rem" }}>เริ่มต้นได้ใน 3 ขั้นตอนง่ายๆ</p>
         </div>
 
         {/* Role Tabs */}
@@ -97,24 +130,34 @@ export default function HowItWorks() {
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
               style={{
-                padding: "0.6rem 1.5rem",
+                display: "flex",
+                alignItems: "center",
+                gap: "7px",
+                padding: "0.6rem 1.4rem",
                 borderRadius: "8px",
-                border: `1px solid ${activeTab === tab.id ? "#F59E0B" : "rgba(255,255,255,0.08)"}`,
-                background: activeTab === tab.id ? "rgba(245,158,11,0.12)" : "transparent",
-                color: activeTab === tab.id ? "#F59E0B" : "#6B7A99",
+                border: `1px solid ${activeTab === tab.id ? tab.color : "rgba(255,255,255,0.08)"}`,
+                background: activeTab === tab.id ? `rgba(${tab.id === "garage" ? "232,182,19" : "16,185,129"},0.1)` : "transparent",
+                color: activeTab === tab.id ? tab.color : "#6B7A99",
                 fontWeight: 600,
-                fontSize: "0.9rem",
+                fontSize: "0.875rem",
                 cursor: "pointer",
                 transition: "all 0.2s",
                 fontFamily: "var(--font-sans)",
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                gap: "2px",
               }}
             >
+              {tab.icon}
               <span>{tab.label}</span>
-              <span style={{ fontSize: "0.65rem", letterSpacing: "0.08em", fontWeight: 400, opacity: 0.7 }}>
+              <span
+                style={{
+                  fontSize: "0.62rem",
+                  letterSpacing: "0.06em",
+                  fontWeight: 400,
+                  opacity: 0.6,
+                  borderLeft: "1px solid currentColor",
+                  paddingLeft: "7px",
+                  marginLeft: "2px",
+                }}
+              >
                 {tab.sublabel}
               </span>
             </button>
@@ -122,73 +165,125 @@ export default function HowItWorks() {
         </div>
 
         {/* Steps */}
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "1.5rem" }}>
-          {active.steps.map((step, i) => (
-            <div
-              key={step.number}
-              style={{
-                position: "relative",
-                padding: "1.75rem",
-                background: "rgba(13,22,38,0.8)",
-                border: "1px solid rgba(255,255,255,0.07)",
-                borderRadius: "12px",
-                overflow: "hidden",
-                transition: "border-color 0.3s",
-              }}
-            >
-              {/* Connector line */}
-              {i < 2 && (
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "1.25rem" }}>
+          {active.steps.map((step, i) => {
+            const IconComp = step.icon
+            return (
+              <div
+                key={step.number}
+                style={{
+                  position: "relative",
+                  padding: "1.75rem",
+                  background: "rgba(13,22,38,0.7)",
+                  border: "1px solid rgba(255,255,255,0.07)",
+                  borderRadius: "14px",
+                  overflow: "hidden",
+                  transition: "border-color 0.25s, transform 0.25s",
+                }}
+                onMouseEnter={(e) => {
+                  const el = e.currentTarget as HTMLElement
+                  el.style.borderColor = `${active.color}33`
+                  el.style.transform = "translateY(-3px)"
+                }}
+                onMouseLeave={(e) => {
+                  const el = e.currentTarget as HTMLElement
+                  el.style.borderColor = "rgba(255,255,255,0.07)"
+                  el.style.transform = "translateY(0)"
+                }}
+              >
+                {/* Subtle top glow */}
                 <div
                   style={{
                     position: "absolute",
-                    top: "2rem",
-                    right: "-0.75rem",
-                    width: "1.5rem",
-                    height: "2px",
-                    background: "rgba(245,158,11,0.3)",
-                    zIndex: 10,
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    height: "1px",
+                    background: `linear-gradient(90deg, transparent, ${step.iconColor}30, transparent)`,
                   }}
-                  className="hidden md:block"
                 />
-              )}
 
-              {/* Step number */}
-              <div
-                className="font-display"
-                style={{
-                  fontSize: "3rem",
-                  fontWeight: 800,
-                  color: "rgba(245,158,11,0.1)",
-                  lineHeight: 1,
-                  marginBottom: "0.75rem",
-                  letterSpacing: "-0.03em",
-                }}
-              >
-                {step.number}
+                {/* Step number (background) */}
+                <div
+                  className="font-display"
+                  style={{
+                    fontSize: "3.5rem",
+                    fontWeight: 800,
+                    color: `${step.iconColor}0D`,
+                    lineHeight: 1,
+                    marginBottom: "0.75rem",
+                    letterSpacing: "-0.03em",
+                    position: "absolute",
+                    top: "1rem",
+                    right: "1.25rem",
+                  }}
+                >
+                  {step.number}
+                </div>
+
+                {/* Icon */}
+                <div
+                  style={{
+                    width: "40px",
+                    height: "40px",
+                    borderRadius: "10px",
+                    background: `${step.iconColor}12`,
+                    border: `1px solid ${step.iconColor}25`,
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    marginBottom: "1rem",
+                  }}
+                >
+                  <IconComp size={18} color={step.iconColor} />
+                </div>
+
+                {/* Step label */}
+                <span
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "4px",
+                    fontSize: "0.62rem",
+                    fontWeight: 700,
+                    letterSpacing: "0.14em",
+                    color: step.iconColor,
+                    textTransform: "uppercase",
+                    marginBottom: "0.5rem",
+                  }}
+                >
+                  STEP {step.number}
+                </span>
+
+                {/* Title */}
+                <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#EDF2FF", margin: "0 0 0.625rem", lineHeight: 1.4 }}>
+                  {step.title}
+                </h3>
+
+                {/* Desc */}
+                <p style={{ fontSize: "0.84rem", color: "#6B7A99", lineHeight: 1.75, margin: 0 }}>
+                  {step.desc}
+                </p>
+
+                {/* Arrow connector */}
+                {i < 2 && (
+                  <div
+                    style={{
+                      position: "absolute",
+                      top: "50%",
+                      right: "-14px",
+                      transform: "translateY(-50%)",
+                      zIndex: 10,
+                      color: `${step.iconColor}50`,
+                    }}
+                    className="hidden md:block"
+                  >
+                    <ArrowRight size={20} />
+                  </div>
+                )}
               </div>
-
-              {/* Icon */}
-              <div style={{ fontSize: "1.75rem", marginBottom: "0.75rem" }}>{step.icon}</div>
-
-              {/* Title */}
-              <h3
-                style={{
-                  fontSize: "1rem",
-                  fontWeight: 700,
-                  color: "#EDF2FF",
-                  margin: "0 0 0.5rem",
-                  lineHeight: 1.4,
-                }}
-              >
-                {step.title}
-              </h3>
-
-              {/* Desc */}
-              <p style={{ fontSize: "0.85rem", color: "#6B7A99", lineHeight: 1.7, margin: 0 }}>
-                {step.desc}
-              </p>
-            </div>
-          ))}
+            )
+          })}
         </div>
       </div>
     </section>

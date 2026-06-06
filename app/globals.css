@@ -212,3 +212,28 @@
 .font-mono-price {
   font-family: var(--font-mono), "IBM Plex Mono", monospace;
 }
+
+/* Zigma brand tokens */
+:root {
+  --brand-gold: #E8B613;
+  --brand-gold-muted: rgba(232, 182, 19, 0.12);
+  --brand-gold-border: rgba(232, 182, 19, 0.25);
+  --brand-gold-glow: rgba(232, 182, 19, 0.3);
+  --brand-green: #10B981;
+  --brand-green-muted: rgba(16, 185, 129, 0.1);
+  --surface-1: rgba(13, 22, 38, 0.8);
+  --surface-2: rgba(13, 22, 38, 0.5);
+  --surface-border: rgba(255, 255, 255, 0.07);
+  --text-primary: #EDF2FF;
+  --text-secondary: #9AA8C0;
+  --text-muted: #6B7A99;
+  --text-faint: #3D4F6B;
+}
+
+/* Card hover lift utility */
+.card-hover {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+}
