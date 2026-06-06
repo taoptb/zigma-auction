@@ -24,9 +24,9 @@ const ibmPlexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Zigma Auction — ระบบ Bidding งานช่างยานยนต์",
+  title: "Zigma Auction — หาช่างยานยนต์คุณภาพ ราคาดี ใกล้คุณ",
   description:
-    "Reverse-auction marketplace ช่างยานยนต์ไทย อู่โพสต์งาน ช่าง bid ราคา — ใครต่ำสุดได้งาน",
+    "แพลตฟอร์มเชื่อมต่ออู่กับช่างยานยนต์ไทย โพสต์งาน รับ bids จากช่างในพื้นที่ เปรียบเทียบ เลือกช่างที่ใช่",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

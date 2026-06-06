@@ -186,7 +186,7 @@ function BidTicker() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
           <TrendingDown size={14} color="#10B981" />
-          <span style={{ fontSize: "0.72rem", color: "#94A3B8", fontWeight: 500 }}>ราคา Bid ต่ำสุดตอนนี้</span>
+          <span style={{ fontSize: "0.72rem", color: "#94A3B8", fontWeight: 500 }}>Bid ดีที่สุดตอนนี้</span>
         </div>
         <span
           className="font-mono-price animate-number-pop"
@@ -277,7 +277,7 @@ export default function Hero() {
                   textTransform: "uppercase",
                 }}
               >
-                REVERSE AUCTION PLATFORM
+                SMART BIDDING PLATFORM
               </span>
             </div>
 
@@ -294,9 +294,9 @@ export default function Hero() {
                 textTransform: "uppercase",
               }}
             >
-              ใครราคา
+              โพสต์งาน
               <br />
-              <span style={{ color: "#1D4ED8" }}>ต่ำสุด</span>
+              <span style={{ color: "#1D4ED8" }}>รับ BIDS</span>
             </h1>
             <h2
               className="font-display animate-fade-up-delay-1"
@@ -310,7 +310,7 @@ export default function Hero() {
                 textTransform: "uppercase",
               }}
             >
-              ได้รับงาน
+              เลือกเอง
             </h2>
 
             {/* Subheading */}
@@ -324,12 +324,12 @@ export default function Hero() {
                 margin: "0 0 2.5rem",
               }}
             >
-              อู่โพสต์งาน — ช่าง freelance แข่ง bid ราคา<br />
-              ระบบเลือกช่างที่{" "}
-              <span style={{ color: "#0F172A", fontWeight: 600 }}>เสนอราคาต่ำสุด</span>{" "}
-              และอยู่{" "}
-              <span style={{ color: "#0F172A", fontWeight: 600 }}>ใกล้ที่สุด</span>{" "}
-              อัตโนมัติ
+              อู่โพสต์งาน — ช่าง freelance ในพื้นที่<br />
+              ส่ง bids มาให้คุณ{" "}
+              <span style={{ color: "#0F172A", fontWeight: 600 }}>เปรียบเทียบราคา</span>{" "}
+              และ{" "}
+              <span style={{ color: "#0F172A", fontWeight: 600 }}>เลือกช่างที่ใช่</span>{" "}
+              ได้เอง
             </p>
 
             {/* CTA Buttons */}
@@ -442,13 +442,13 @@ export default function Hero() {
               </span>
               <span style={{ display: "flex", alignItems: "center", gap: "4px", fontSize: "0.7rem", color: "#94A3B8" }}>
                 <TrendingDown size={12} />
-                ราคากำลังลดลง
+                ช่างกำลัง bid
               </span>
             </div>
             <BidTicker />
             <p style={{ fontSize: "0.75rem", color: "#94A3B8", textAlign: "center", lineHeight: 1.7 }}>
-              ช่างหลายคน bid แข่งกัน — ราคายิ่งลด ยิ่งดีสำหรับอู่<br />
-              ช่างที่ bid ต่ำสุด + ใกล้ที่สุด = ได้รับงาน
+              ช่างหลายคน bid แข่งกัน — คุณเห็นราคาและระยะทางแบบ live<br />
+              เปรียบเทียบแล้วเลือก bid ที่คุ้มค่าที่สุดได้เอง
             </p>
           </div>
         </div>

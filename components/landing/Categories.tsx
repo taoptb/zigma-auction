@@ -82,7 +82,7 @@ export default function Categories() {
               ประเภทงาน
             </h2>
             <p style={{ color: "#64748B", fontSize: "0.9rem", margin: 0 }}>
-              {CATEGORIES.length} ประเภท — พร้อมรับ bid ทั้งหมด
+              {CATEGORIES.length} ประเภท — พร้อมให้บริการทั่วไทย
             </p>
           </div>
         </div>

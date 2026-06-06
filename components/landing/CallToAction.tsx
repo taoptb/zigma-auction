@@ -5,14 +5,14 @@ import { Store, Wrench, Check, ArrowRight } from "lucide-react"
 
 const GARAGE_FEATURES = [
   "โพสต์งานได้ทันที ไม่จำกัด",
-  "ช่างมา bid ให้เองอัตโนมัติ",
-  "เลือกราคาที่พอใจ",
+  "ช่างในพื้นที่ bid มาให้เองอัตโนมัติ",
+  "เลือก bid ที่ถูกใจเอง",
   "ติดตามงาน real-time",
 ]
 
 const TECH_FEATURES = [
   "งานใกล้ตำแหน่งของคุณ",
-  "bid ราคาที่คุ้มค่า",
+  "เสนอราคาตามความถนัด",
   "รับงานได้ทุกวัน",
   "ไม่มีค่า commission ล่วงหน้า",
 ]
@@ -143,8 +143,8 @@ export default function CallToAction() {
               สำหรับอู่ / ร้าน
             </h3>
             <p style={{ color: "#475569", fontSize: "0.9rem", lineHeight: 1.75, margin: "0 0 1.5rem" }}>
-              โพสต์งานได้ไม่จำกัด รับช่างคุณภาพในราคาที่แข่งขัน
-              ไม่ต้องโทรหาช่างทีละคนอีกต่อไป
+              โพสต์งานไว้ ช่างในพื้นที่ส่งราคามาให้เอง
+              เปรียบเทียบแล้วเลือกคนที่ตรงใจ ไม่ต้องโทรหาช่างทีละคนอีกต่อไป
             </p>
 
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem", display: "flex", flexDirection: "column", gap: "0.5rem" }}>
@@ -270,8 +270,8 @@ export default function CallToAction() {
               สำหรับช่าง
             </h3>
             <p style={{ color: "#475569", fontSize: "0.9rem", lineHeight: 1.75, margin: "0 0 1.5rem" }}>
-              หางานในพื้นที่ใกล้บ้าน ไม่ต้องรอลูกค้าโทรมา
-              แข่งราคาและเพิ่มรายได้ทุกวัน
+              หางานในพื้นที่ใกล้บ้าน ไม่ต้องรอให้ลูกค้าโทรมาหา
+              เสนอราคาตามความถนัด เพิ่มรายได้ทุกวัน
             </p>
 
             <ul style={{ listStyle: "none", padding: 0, margin: "0 0 2rem", display: "flex", flexDirection: "column", gap: "0.5rem" }}>
